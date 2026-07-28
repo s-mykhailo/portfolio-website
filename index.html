@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name — Python Developer</title>
+  <meta name="description" content="Portfolio of a Python developer building automation, web scraping and Telegram bot tools." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#home" class="logo">&lt;dev/&gt;</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero / About -->
+    <section id="home" class="hero container">
+      <p class="eyebrow">Hi, I'm</p>
+      <h1>Your Name</h1>
+      <p class="hero-subtitle">Python developer in training, building automation &amp; data-scraping tools.</p>
+      <a href="#projects" class="btn btn-primary">See my projects</a>
+    </section>
+
+    <section id="about" class="section container">
+      <h2 class="section-title">About me</h2>
+      <p class="about-text">
+        I'm a student learning Python development, currently focused on building
+        automation and data-scraping tools. I enjoy turning repetitive manual work
+        into small, reliable scripts and bots. I'm actively looking for freelance
+        opportunities where I can apply and grow these skills on real projects.
+      </p>
+    </section>
+
+    <section id="skills" class="section container">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Python</h3>
+          <p>Core language for scripting, automation and backend logic.</p>
+        </div>
+        <div class="skill-card">
+          <h3>Telegram Bots</h3>
+          <p>Building bots with <span class="hl">aiogram</span> for messaging and automation workflows.</p>
+        </div>
+        <div class="skill-card">
+          <h3>Web Scraping</h3>
+          <p><span class="hl">BeautifulSoup</span> &amp; <span class="hl">Selenium</span> for collecting and structuring web data.</p>
+        </div>
+        <div class="skill-card">
+          <h3>Local LLM Integration</h3>
+          <p>Connecting local language models into scripts for text analysis and classification.</p>
+        </div>
+        <div class="skill-card">
+          <h3>Data Analysis</h3>
+          <p>Basic data wrangling and analysis with <span class="hl">pandas</span>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <h3>Telegram Lead Scraper</h3>
+          <p>Scrapes Telegram channels and uses a local LLM to detect potential client leads in a chosen niche.</p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Telethon</span>
+            <span class="tag">LLM</span>
+          </div>
+          <a href="#" class="btn btn-secondary">View on GitHub</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Automated Scheduling Tool</h3>
+          <p>A Python-based scheduler that automates recurring tasks and reminders.</p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">APScheduler</span>
+          </div>
+          <a href="#" class="btn btn-secondary">View on GitHub</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Portfolio Website</h3>
+          <p>This very site — a dark-themed, responsive single-page portfolio built from scratch.</p>
+          <div class="tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JS</span>
+          </div>
+          <a href="#" class="btn btn-secondary">View on GitHub</a>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <h2 class="section-title">Contact</h2>
+      <p class="contact-text">Feel free to reach out — I'm open to freelance work and collaboration.</p>
+      <div class="contact-links">
+        <a href="https://t.me/your_telegram_handle" class="contact-item" target="_blank" rel="noopener">
+          Telegram: @your_telegram_handle
+        </a>
+        <a href="mailto:you@example.com" class="contact-item">
+          Email: you@example.com
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Your Name. Built with HTML, CSS &amp; JS.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
