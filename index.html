@@ -3,129 +3,219 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Your Name — Python Developer</title>
+  <title>S-Mykhailo — Python Developer</title>
   <meta name="description" content="Portfolio of a Python developer building automation, web scraping and Telegram bot tools." />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
   <header class="site-header">
     <nav class="nav container">
-      <a href="#home" class="logo">&lt;dev/&gt;</a>
+      <a href="#home" class="logo">S-Mykhailo</a>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
         <span></span>
         <span></span>
         <span></span>
       </button>
       <ul class="nav-links" id="navLinks">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#about" data-nav>About</a></li>
+        <li><a href="#skills" data-nav>Skills</a></li>
+        <li><a href="#projects" data-nav>Projects</a></li>
+        <li><a href="#contact" data-nav>Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <!-- Hero / About -->
+    <!-- Hero -->
     <section id="home" class="hero container">
-      <p class="eyebrow">Hi, I'm</p>
-      <h1>Your Name</h1>
-      <p class="hero-subtitle">Python developer in training, building automation &amp; data-scraping tools.</p>
-      <a href="#projects" class="btn btn-primary">See my projects</a>
-    </section>
-
-    <section id="about" class="section container">
-      <h2 class="section-title">About me</h2>
-      <p class="about-text">
-        I'm a student learning Python development, currently focused on building
-        automation and data-scraping tools. I enjoy turning repetitive manual work
-        into small, reliable scripts and bots. I'm actively looking for freelance
-        opportunities where I can apply and grow these skills on real projects.
+      <div class="hero-glow" aria-hidden="true"></div>
+      <p class="eyebrow reveal">Hi, I'm</p>
+      <h1 class="hero-name reveal" style="--delay: 0.08s">S-Mykhailo</h1>
+      <p class="hero-role reveal" style="--delay: 0.16s">
+        <span id="typewriter"></span><span class="caret" aria-hidden="true"></span>
       </p>
+      <p class="hero-subtitle reveal" style="--delay: 0.24s">
+        Python developer in training, building automation &amp; data-scraping tools.
+      </p>
+      <a href="#projects" class="btn btn-primary reveal" style="--delay: 0.32s">See my projects</a>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll down">
+        <span></span>
+      </a>
     </section>
 
-    <section id="skills" class="section container">
-      <h2 class="section-title">Skills</h2>
-      <div class="skills-grid">
-        <div class="skill-card">
-          <h3>Python</h3>
-          <p>Core language for scripting, automation and backend logic.</p>
+    <!-- Full-bleed kinetic marquee -->
+    <div class="marquee reveal" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Python</span><span class="dot">•</span>
+        <span>Automation</span><span class="dot">•</span>
+        <span>Telegram Bots</span><span class="dot">•</span>
+        <span>Web Scraping</span><span class="dot">•</span>
+        <span>Local LLMs</span><span class="dot">•</span>
+        <span>Data Analysis</span><span class="dot">•</span>
+        <span>Python</span><span class="dot">•</span>
+        <span>Automation</span><span class="dot">•</span>
+        <span>Telegram Bots</span><span class="dot">•</span>
+        <span>Web Scraping</span><span class="dot">•</span>
+        <span>Local LLMs</span><span class="dot">•</span>
+        <span>Data Analysis</span><span class="dot">•</span>
+      </div>
+    </div>
+
+    <!-- About -->
+    <section id="about" class="section container">
+      <h2 class="section-title reveal"><span class="section-index">01</span> About me</h2>
+      <div class="about-grid reveal">
+        <p class="about-text">
+          I'm a student learning Python development, currently focused on building
+          automation and data-scraping tools. I enjoy turning repetitive manual work
+          into small, reliable scripts and bots.
+        </p>
+        <p class="about-highlight">
+          Actively looking for freelance opportunities where I can apply and grow
+          these skills on real projects.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <h2 class="section-title container reveal"><span class="section-index">02</span> Skills</h2>
+
+      <div class="marquee marquee--reverse reveal" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Python</span><span class="dot">•</span>
+          <span>aiogram</span><span class="dot">•</span>
+          <span>BeautifulSoup</span><span class="dot">•</span>
+          <span>Selenium</span><span class="dot">•</span>
+          <span>Local LLMs</span><span class="dot">•</span>
+          <span>pandas</span><span class="dot">•</span>
+          <span>requests</span><span class="dot">•</span>
+          <span>SQLite</span><span class="dot">•</span>
+          <span>PostgreSQL</span><span class="dot">•</span>
+          <span>APScheduler</span><span class="dot">•</span>
+          <span>Python</span><span class="dot">•</span>
+          <span>aiogram</span><span class="dot">•</span>
+          <span>BeautifulSoup</span><span class="dot">•</span>
+          <span>Selenium</span><span class="dot">•</span>
+          <span>Local LLMs</span><span class="dot">•</span>
+          <span>pandas</span><span class="dot">•</span>
+          <span>requests</span><span class="dot">•</span>
+          <span>SQLite</span><span class="dot">•</span>
+          <span>PostgreSQL</span><span class="dot">•</span>
+          <span>APScheduler</span><span class="dot">•</span>
         </div>
-        <div class="skill-card">
-          <h3>Telegram Bots</h3>
-          <p>Building bots with <span class="hl">aiogram</span> for messaging and automation workflows.</p>
-        </div>
-        <div class="skill-card">
-          <h3>Web Scraping</h3>
-          <p><span class="hl">BeautifulSoup</span> &amp; <span class="hl">Selenium</span> for collecting and structuring web data.</p>
-        </div>
-        <div class="skill-card">
-          <h3>Local LLM Integration</h3>
-          <p>Connecting local language models into scripts for text analysis and classification.</p>
-        </div>
-        <div class="skill-card">
-          <h3>Data Analysis</h3>
-          <p>Basic data wrangling and analysis with <span class="hl">pandas</span>.</p>
+      </div>
+
+      <div class="container">
+        <div class="skills-grid">
+          <div class="skill-card reveal" style="--delay: 0.05s">
+            <h3>Python</h3>
+            <p>Core language for scripting, automation and backend logic.</p>
+          </div>
+          <div class="skill-card reveal" style="--delay: 0.1s">
+            <h3>Telegram Bots</h3>
+            <p>Building bots with <span class="hl">aiogram</span> for messaging and automation workflows.</p>
+          </div>
+          <div class="skill-card reveal" style="--delay: 0.15s">
+            <h3>Web Scraping</h3>
+            <p><span class="hl">BeautifulSoup</span> &amp; <span class="hl">Selenium</span> for collecting and structuring web data.</p>
+          </div>
+          <div class="skill-card reveal" style="--delay: 0.2s">
+            <h3>Local LLM Integration</h3>
+            <p>Connecting local language models into scripts for text analysis and classification.</p>
+          </div>
+          <div class="skill-card reveal" style="--delay: 0.25s">
+            <h3>Data Analysis</h3>
+            <p>Basic data wrangling and analysis with <span class="hl">pandas</span>.</p>
+          </div>
+          <div class="skill-card reveal" style="--delay: 0.3s">
+            <h3>APIs &amp; Integrations</h3>
+            <p>Talking to REST APIs with <span class="hl">requests</span> and wiring services together.</p>
+          </div>
+          <div class="skill-card reveal" style="--delay: 0.35s">
+            <h3>Databases</h3>
+            <p><span class="hl">SQLite</span> &amp; <span class="hl">PostgreSQL</span> for storing scraped and processed data.</p>
+          </div>
+          <div class="skill-card reveal" style="--delay: 0.4s">
+            <h3>Task Scheduling</h3>
+            <p>Recurring jobs and automation with <span class="hl">APScheduler</span> and cron-style triggers.</p>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- Projects -->
     <section id="projects" class="section container">
-      <h2 class="section-title">Projects</h2>
-      <div class="projects-grid">
+      <h2 class="section-title reveal"><span class="section-index">03</span> Projects</h2>
 
-        <article class="project-card">
-          <h3>Telegram Lead Scraper</h3>
-          <p>Scrapes Telegram channels and uses a local LLM to detect potential client leads in a chosen niche.</p>
-          <div class="tags">
-            <span class="tag">Python</span>
-            <span class="tag">Telethon</span>
-            <span class="tag">LLM</span>
+      <div class="project-rows">
+        <article class="project-row reveal" style="--delay: 0.05s">
+          <span class="project-index" aria-hidden="true">01</span>
+          <div class="project-info">
+            <h3>Telegram Lead Scraper</h3>
+            <p>Scrapes Telegram channels and uses a local LLM to detect potential client leads in a chosen niche.</p>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">Telethon</span>
+              <span class="tag">LLM</span>
+            </div>
+            <a href="https://github.com/s-mykhailo/telegram-lead-scraper" class="btn btn-secondary" target="_blank" rel="noopener">View on GitHub</a>
           </div>
-          <a href="#" class="btn btn-secondary">View on GitHub</a>
         </article>
 
-        <article class="project-card">
-          <h3>Automated Scheduling Tool</h3>
-          <p>A Python-based scheduler that automates recurring tasks and reminders.</p>
-          <div class="tags">
-            <span class="tag">Python</span>
-            <span class="tag">APScheduler</span>
+        <article class="project-row reveal" style="--delay: 0.1s">
+          <span class="project-index" aria-hidden="true">02</span>
+          <div class="project-info">
+            <h3>Automated Scheduling Tool</h3>
+            <p>A Python-based scheduler that automates recurring tasks and reminders.</p>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">APScheduler</span>
+            </div>
+            <a href="https://github.com/s-mykhailo/scheduling-tool" class="btn btn-secondary" target="_blank" rel="noopener">View on GitHub</a>
           </div>
-          <a href="#" class="btn btn-secondary">View on GitHub</a>
         </article>
 
-        <article class="project-card">
-          <h3>Portfolio Website</h3>
-          <p>This very site — a dark-themed, responsive single-page portfolio built from scratch.</p>
-          <div class="tags">
-            <span class="tag">HTML</span>
-            <span class="tag">CSS</span>
-            <span class="tag">JS</span>
+        <article class="project-row reveal" style="--delay: 0.15s">
+          <span class="project-index" aria-hidden="true">03</span>
+          <div class="project-info">
+            <h3>Portfolio Website</h3>
+            <p>This very site — a dark-themed, kinetic-typography portfolio built from scratch.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JS</span>
+            </div>
+            <a href="https://github.com/s-mykhailo/portfolio-website" class="btn btn-secondary" target="_blank" rel="noopener">View on GitHub</a>
           </div>
-          <a href="#" class="btn btn-secondary">View on GitHub</a>
         </article>
-
       </div>
     </section>
 
+    <!-- Contact -->
     <section id="contact" class="section container">
-      <h2 class="section-title">Contact</h2>
-      <p class="contact-text">Feel free to reach out — I'm open to freelance work and collaboration.</p>
+      <h2 class="section-title reveal"><span class="section-index">04</span> Contact</h2>
+      <p class="contact-text reveal">Feel free to reach out — I'm open to freelance work and collaboration.</p>
       <div class="contact-links">
-        <a href="https://t.me/your_telegram_handle" class="contact-item" target="_blank" rel="noopener">
-          Telegram: @your_telegram_handle
+        <a href="https://t.me/sachenko_myhailo" class="contact-big-link reveal" style="--delay: 0.05s" target="_blank" rel="noopener">
+          <span>Telegram</span>
+          <span class="handle">@sachenko_myhailo</span>
         </a>
-        <a href="mailto:you@example.com" class="contact-item">
-          Email: you@example.com
+        <a href="mailto:mykhailo.savchenko11@gmail.com" class="contact-big-link reveal" style="--delay: 0.1s">
+          <span>Email</span>
+          <span class="handle">mykhailo.savchenko11@gmail.com</span>
         </a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>&copy; <span id="year"></span> Your Name. Built with HTML, CSS &amp; JS.</p>
+    <p>&copy; <span id="year"></span> S-Mykhailo. Built with HTML, CSS &amp; JS.</p>
   </footer>
 
   <script src="script.js"></script>
