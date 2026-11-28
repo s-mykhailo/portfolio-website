@@ -59,3 +59,13 @@ This site (and the code behind it) is a real, working example of how I
 build things — not a mockup. If you want to see how I approach a project
 you have in mind, my contact details are on the page, or just message me
 on Telegram.
+
+---
+
+## Автооновлення та автор
+
+Сервіси автооновлюються з GitHub.
+
+- Репозиторій: https://github.com/s-mykhailo/portfolio-website
+- Канал: https://t.me/s_mykhailo_dev
+- Автор: https://t.me/savchenko_mykhailo
